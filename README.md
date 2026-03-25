@@ -1,2 +1,4 @@
-# Github-setup-task
-My first GitHub repository
+# My GitHub Setup Task
+Name: Your Name  
+Department: Your Department  
+Year: Your Year  
